@@ -1,0 +1,9 @@
+{
+  "extends": "@watermelon/typescript-config/base.json",
+  "compilerOptions": {
+    "outDir": "./dist",
+    "lib": ["ES2022"],
+    "jsx": "react-jsx"
+  },
+  "include": ["convex"]
+}

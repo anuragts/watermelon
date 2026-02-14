@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Watermelon",
+    "slug": "watermelon",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "watermelon",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.watermelon.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#16a34a"
+      },
+      "package": "com.watermelon.app"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
